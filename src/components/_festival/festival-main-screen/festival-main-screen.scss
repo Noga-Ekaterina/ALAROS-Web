@@ -10,6 +10,7 @@
   }
 
   &__block-text{
+    --main-screen-text-left: 0;
     width: 512rem;
     position: relative;
     display: flex;
@@ -31,19 +32,12 @@
     }
 
     >*:last-child{
-      position: absolute;
-      left: 0;
       right: 0;
-      bottom: 30rem;
       padding-inline: var(--p-x);
       color: #C3C3C3;
       z-index: 2;
       display: flex;
       justify-content: space-between;
-
-      @include sm{
-        bottom: 20rem;
-      }
     }
   }
 

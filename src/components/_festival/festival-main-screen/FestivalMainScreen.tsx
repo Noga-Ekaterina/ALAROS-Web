@@ -12,7 +12,7 @@ interface Props{
 const FestivalMainScreen = ({pageData}: Props) => {
   return (
       <div className="main-screen festival-main-screen">
-        <div className="festival-main-screen__block-text">
+        <div className="main-screen__block-text festival-main-screen__block-text">
           <div className="main-screen__bg" style={{backgroundImage: 'url("/Assets/Pages/Festival-main/bg/1.svg")'}}/>
           <HtmlProcessing html={pageData.mainScreenLeftSection}/>
         </div>

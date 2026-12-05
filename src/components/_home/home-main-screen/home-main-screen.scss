@@ -192,7 +192,7 @@
 
           @include adaptive((
                   padding: (default: 12rem, xxl: 30, md: 10, md-book: 15, sm: 12),
-                  width: (default: 173rem, xxl: 365, md: 130, md-book: 182, sm: 189)
+                  min-width: (default: 173rem, xxl: 365, md: 130, md-book: 182, sm: 189)
           ));
 
           @include hover{

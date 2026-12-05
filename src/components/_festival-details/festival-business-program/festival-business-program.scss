@@ -36,7 +36,16 @@
     }
 
     h2{
-      max-width: 828rem;
+      margin-bottom: 14rem;
+
+      @include adaptive((
+              width: (
+                      default: 474rem,
+                      xxl: 1135,
+                      xl: 840,
+                      md: 392,
+              )
+      ));
 
       @include title-font;
 
@@ -56,6 +65,10 @@
         @include sm{
           width: 100%;
           margin-left: 0;
+        }
+
+        &:last-child{
+          margin-bottom: 0;
         }
 
         +.festival-business-program__content, + .swiper{

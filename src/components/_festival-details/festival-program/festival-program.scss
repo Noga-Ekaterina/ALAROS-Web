@@ -4,7 +4,6 @@
   padding-block: 25rem 30rem;
 
   *{
-    @include body-font
   }
 
   &__title{
@@ -20,6 +19,7 @@
     align-items: baseline;
     gap: 17rem;
     position: relative;
+    @include body-font;
 
     &--start-day{
       padding-top: 13rem;

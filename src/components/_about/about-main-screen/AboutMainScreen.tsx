@@ -10,7 +10,7 @@ interface Props{
 const AboutMainScreen = ({pageData}: Props) => {
   return (
       <div className="main-screen about-main-screen">
-        <div className="about-main-screen__block-text">
+        <div className="main-screen__block-text about-main-screen__block-text">
           <div className="main-screen__bg" style={{backgroundImage: 'url("/Assets/Pages/About/bg/1.svg")'}}/>
 
           <HtmlProcessing html={pageData.mainScreenLeftSection}/>

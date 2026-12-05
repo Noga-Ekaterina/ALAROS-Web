@@ -31,4 +31,24 @@
     background-repeat: no-repeat;
     background-size: cover;
   }
+
+  .main-screen__block-text{
+    >*:last-child{
+      position: absolute;
+      left: var(--main-screen-text-left, var(--p-x));
+      bottom: 30rem;
+
+      @include sm{
+        bottom: 20rem;
+      }
+      
+      a{
+        @extend %link-underline;
+
+        &:hover{
+          text-decoration-color: transparent;
+        }
+      }
+    }
+  }
 }

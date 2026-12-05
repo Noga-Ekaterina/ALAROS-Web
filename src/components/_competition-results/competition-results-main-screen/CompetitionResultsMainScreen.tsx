@@ -10,7 +10,7 @@ interface Props{
 const CompetitionResultsMainScreen = ({pageData}: Props) => {
   return (
       <div className="main-screen competition-results-main-screen">
-        <div className="competition-results-main-screen__block-text">
+        <div className="main-screen__block-text competition-results-main-screen__block-text">
           <div className="main-screen__bg" style={{backgroundImage: 'url("/Assets/Pages/Competition-results/bg/1.svg")'}}/>
 
           <HtmlProcessing html={pageData.mainScreenLeftSection}/>

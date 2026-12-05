@@ -43,7 +43,7 @@ const Session = ({speakers, speakersTitle, moderatorTitle, moderator, title, dat
           <h2>{nonBreakingSpaces(title)}</h2>
           <HtmlProcessing html={description ||""}/>
 
-          {
+          {(moderatorTitle || speakers.length > 0) && (
             (isClient&&!mobileScreen) ?
                 <div className="festival-business-program__content">
                   <div className="">
@@ -102,7 +102,7 @@ const Session = ({speakers, speakersTitle, moderatorTitle, moderator, title, dat
                     }
                   </Swiper>
                 </>
-          }
+          )}
         </div>
       </div>
   )

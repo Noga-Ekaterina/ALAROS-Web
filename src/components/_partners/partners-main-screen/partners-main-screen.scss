@@ -32,16 +32,6 @@
       z-index: 2;
       color: inherit;
     }
-
-    >*:last-child{
-      position: absolute;
-      left: var(--p-x);
-      bottom: 30rem;
-
-      @include sm{
-        bottom: 20rem;
-      }
-    }
   }
 
   h1{
